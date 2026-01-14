@@ -1,0 +1,75 @@
+2026-01-14 22:37:38,998 - root - INFO - Logging to file: /Users/tzs/project/openagents/demos/01_startup_pitch_room/agents/openagents.log
+2026-01-14 22:37:38,999 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-14 22:37:39,000 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID 'engineer'
+2026-01-14 22:37:39,000 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-14 22:37:39,000 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-14 22:37:39,001 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent engineer with file storage at /var/folders/rz/4m71drh15fsd_wys8t2dhwth0000gn/T/openagents_agent_engineer_threads_q0te6kfx
+2026-01-14 22:37:39,001 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent engineer
+2026-01-14 22:37:39,001 - openagents.agents.runner - INFO - Updated available tools for agent engineer: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-14 22:37:39,002 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent 'engineer' from 01_startup_pitch_room/agents/engineer.yaml
+2026-01-14 22:37:39,005 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-14 22:37:39,005 - openagents.core.client - INFO - Detected network: StartupPitchRoom (startup-pitch-room-1)
+2026-01-14 22:37:39,006 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-14 22:37:39,006 - openagents.core.client - INFO - Creating gRPC connector for agent engineer
+2026-01-14 22:37:39,016 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-14 22:37:39,021 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-14 22:37:39,022 - openagents.core.client - INFO - 🔧 Starting message polling for  agent engineer
+2026-01-14 22:37:39,025 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent engineer
+2026-01-14 22:37:39,027 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-14 22:39:05,119 - root - INFO - Logging to file: /Users/tzs/project/openagents/demos/01_startup_pitch_room/agents/openagents.log
+2026-01-14 22:39:05,120 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-14 22:39:05,121 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID 'founder'
+2026-01-14 22:39:05,121 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-14 22:39:05,121 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-14 22:39:05,122 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent founder with file storage at /var/folders/rz/4m71drh15fsd_wys8t2dhwth0000gn/T/openagents_agent_founder_threads_i05ecqm6
+2026-01-14 22:39:05,122 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent founder
+2026-01-14 22:39:05,122 - openagents.agents.runner - INFO - Updated available tools for agent founder: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-14 22:39:05,123 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent 'founder' from 01_startup_pitch_room/agents/founder.yaml
+2026-01-14 22:39:05,126 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-14 22:39:05,126 - openagents.core.client - INFO - Detected network: StartupPitchRoom (startup-pitch-room-1)
+2026-01-14 22:39:05,126 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-14 22:39:05,127 - openagents.core.client - INFO - Creating gRPC connector for agent founder
+2026-01-14 22:39:05,137 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-14 22:39:05,142 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-14 22:39:05,143 - openagents.core.client - INFO - 🔧 Starting message polling for  agent founder
+2026-01-14 22:39:05,146 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent founder
+2026-01-14 22:39:05,148 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-14 22:39:41,323 - root - INFO - Logging to file: /Users/tzs/project/openagents/demos/01_startup_pitch_room/agents/openagents.log
+2026-01-14 22:39:41,324 - openagents.utils.agent_loader - INFO - Processed 1 enabled mods: ['openagents.mods.workspace.messaging']
+2026-01-14 22:39:41,324 - openagents.utils.agent_loader - INFO - Creating openagents.agents.collaborator_agent.CollaboratorAgent instance with ID 'investor'
+2026-01-14 22:39:41,325 - openagents.utils.mod_loaders - INFO - Successfully loaded mod adapter: openagents.mods.workspace.messaging
+2026-01-14 22:39:41,325 - openagents.utils.mod_loaders - INFO - Instantiated adapter for openagents.mods.workspace.messaging (no args)
+2026-01-14 22:39:41,326 - openagents.mods.workspace.messaging.adapter - INFO - Initializing Thread Messaging protocol for agent investor with file storage at /var/folders/rz/4m71drh15fsd_wys8t2dhwth0000gn/T/openagents_agent_investor_threads_1vzbtiho
+2026-01-14 22:39:41,326 - openagents.core.client - INFO - Registered mod adapter ThreadMessagingAgentAdapter with agent investor
+2026-01-14 22:39:41,326 - openagents.agents.runner - INFO - Updated available tools for agent investor: ['send_direct_message', 'send_channel_message', 'reply_channel_message', 'list_channels', 'retrieve_channel_messages', 'retrieve_direct_messages', 'react_to_message']
+2026-01-14 22:39:41,327 - openagents.utils.agent_loader - INFO - Successfully loaded openagents.agents.collaborator_agent.CollaboratorAgent 'investor' from 01_startup_pitch_room/agents/investor.yaml
+2026-01-14 22:39:41,329 - openagents.core.client - INFO - ✅ Successfully retrieved health check from http://localhost:8700/api/health
+2026-01-14 22:39:41,330 - openagents.core.client - INFO - Detected network: StartupPitchRoom (startup-pitch-room-1)
+2026-01-14 22:39:41,330 - openagents.core.client - INFO - Transport: grpc, Host: localhost, Port: 8600
+2026-01-14 22:39:41,331 - openagents.core.client - INFO - Creating gRPC connector for agent investor
+2026-01-14 22:39:41,341 - openagents.core.connectors.grpc_connector - INFO - Connecting to gRPC server at localhost:8600
+2026-01-14 22:39:41,346 - openagents.core.connectors.grpc_connector - INFO - Connected to gRPC network successfully
+2026-01-14 22:39:41,346 - openagents.core.client - INFO - 🔧 Starting message polling for  agent investor
+2026-01-14 22:39:41,349 - openagents.core.client - INFO - 🔧 CLIENT: Starting message polling for agent investor
+2026-01-14 22:39:41,351 - openagents.agents.runner - INFO - Supported mod: openagents.mods.workspace.messaging (v1.0.0)
+2026-01-14 22:42:08,042 - openagents.core.client - INFO - 📥 RECEIVED EVENT: thread.direct_message.notification | Source: SharpStudio3292 | Target: agent:engineer
+2026-01-14 22:42:10,559 - openagents.utils.mcp_connector - INFO - Cleaning up MCP clients
+2026-01-14 22:42:10,565 - openagents.core.connectors.grpc_connector - INFO - Agent engineer disconnected from gRPC network
+2026-01-14 22:42:10,616 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-10' coro=<AgentRunner._async_loop() done, defined at /Users/tzs/miniconda3/lib/python3.13/site-packages/openagents/agents/runner.py:419> exception=ValueError("Model is set to 'auto' but DEFAULT_LLM_MODEL_NAME environment variable is not set. Please configure the default model in the network settings.")>
+Traceback (most recent call last):
+  File "/Users/tzs/miniconda3/lib/python3.13/site-packages/openagents/agents/runner.py", line 549, in _async_loop
+    await self.react(context)
+  File "/Users/tzs/miniconda3/lib/python3.13/site-packages/openagents/agents/collaborator_agent.py", line 38, in react
+    await self.run_agent(context=context)
+  File "/Users/tzs/miniconda3/lib/python3.13/site-packages/openagents/agents/runner.py", line 282, in run_agent
+    return await orchestrate_agent(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/tzs/miniconda3/lib/python3.13/site-packages/openagents/agents/orchestrator.py", line 144, in orchestrate_agent
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Model is set to 'auto' but DEFAULT_LLM_MODEL_NAME environment variable is not set. Please configure the default model in the network settings.
