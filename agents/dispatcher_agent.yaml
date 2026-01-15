@@ -23,8 +23,8 @@ config:
 mods:
   - name: "openagents.mods.workspace.messaging"
     enabled: true  # 消息通信模块（必选）
-  - name: "openagents.mods.tools.intent_classifier"
-    enabled: true  # 意图识别模块（核心扩展）
+#  - name: "openagents.mods.tools.intent_classifier"
+#    enabled: true  # 意图识别模块（核心扩展）
 connection:
   host: "localhost"
   port: 8700
