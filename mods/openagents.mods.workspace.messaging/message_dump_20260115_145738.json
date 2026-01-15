@@ -1,0 +1,211 @@
+{
+  "SharpStudio3292_1768459757274_alhoowd50": {
+    "event_name": "thread.channels.list",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459757274_alhoowd50",
+    "timestamp": 1768459757,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest"
+  },
+  "SharpStudio3292_1768459757303_1qg2ldhwe": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459757303_1qg2ldhwe",
+    "timestamp": 1768459757,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "personal-assistant-main",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest"
+  },
+  "SharpStudio3292_1768459758270_cwivzo3ih": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459758270_cwivzo3ih",
+    "timestamp": 1768459758,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "engineer",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest"
+  },
+  "SharpStudio3292_1768459760611_sfo512n5d": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459760611_sfo512n5d",
+    "timestamp": 1768459760,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "task-results",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest"
+  },
+  "SharpStudio3292_1768459761743_uabkku02u": {
+    "event_name": "thread.channel_messages.retrieve",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459761743_uabkku02u",
+    "timestamp": 1768459761,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "channel": "personal-assistant-main",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest"
+  },
+  "SharpStudio3292_1768459882734_ywrs877k3": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459882734_ywrs877k3",
+    "timestamp": 1768459882,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "dispatcher",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest"
+  },
+  "SharpStudio3292_1768459885335_di9p7y18j": {
+    "event_name": "thread.direct_message.send",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459885335_di9p7y18j",
+    "timestamp": 1768459885,
+    "source_type": "agent",
+    "destination_id": "agent:dispatcher",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "dispatcher",
+      "content": {
+        "text": "hi"
+      },
+      "message_type": "direct_message"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest",
+    "quoted_message_id": null,
+    "quoted_text": null
+  },
+  "SharpStudio3292_1768459931095_27be7clxu": {
+    "event_name": "thread.direct_messages.retrieve",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768459931095_27be7clxu",
+    "timestamp": 1768459931,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "target_agent_id": "dispatcher",
+      "limit": 200,
+      "offset": 0
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "XqILgONCtTaKbX6gPbcMenYAbq9UANXMPAmlqObgDCcuMtikKJ30xViVYIkpp0HR",
+    "source_agent_group": "guest"
+  },
+  "SharpStudio3292_1768460258792_1zxev5zqn": {
+    "event_name": "thread.channels.list",
+    "source_id": "SharpStudio3292",
+    "event_id": "SharpStudio3292_1768460258792_1zxev5zqn",
+    "timestamp": 1768460258,
+    "source_type": "agent",
+    "destination_id": "mod:openagents.mods.workspace.messaging",
+    "relevant_mod": null,
+    "requires_response": false,
+    "response_to": null,
+    "thread_name": null,
+    "payload": {
+      "action": "list_channels",
+      "message_type": "channel_info"
+    },
+    "metadata": {},
+    "text_representation": null,
+    "visibility": "network",
+    "allowed_agents": null,
+    "secret": "ZM4aASAZJOBBDm3dVTzxp8PlpTt9va212Op0PwOE3EiznX21UilrAk4alLron5Bx",
+    "source_agent_group": "guest"
+  }
+}
